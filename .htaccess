@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+
+# inc/, sql/ y lanzador/ no se sirven nunca por web
+RewriteEngine On
+RewriteRule ^(inc|sql|lanzador)(/|$) - [F,L]
+RewriteRule ^(Leame\.md|Licencia\.txt)$ - [F,L]

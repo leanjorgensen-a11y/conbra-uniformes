@@ -1,0 +1,8 @@
+Uniforme — Licencia
+-----------------------------------------------------------------------------------------------
+Panel oculto (cambiar fecha de vencimiento):
+
+-> https://bragatex.com.ar/uniforme/panel_a46bd3.php   :  LicenciaUniforme-Leandro-2026!
+
+En el código solo están la sal y el hash (inc/licencia.php). Este archivo NO se sube al servidor.
+-----------------------------------------------------------------------------------------------

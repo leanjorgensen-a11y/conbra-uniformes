@@ -1,0 +1,6 @@
+# Configuración con la clave de la base: en el hosting se crea desde inc/config.example.php
+inc/config.php
+# Notas con contraseñas
+Leame.txt
+# Metadatos de Windows
+*:Zone.Identifier
